@@ -8,7 +8,7 @@ Recursos para entrada e cadastro.
 Contém as “tabs” Anúncios[3] e Wishlist[4].
 
 3. **Anúncios:** Aqui estarão todos os anúncios de livros que estão próximos.  Ao clicar em um anúncio aparecerá as opções de Adicionar na WishList e Visualizar Livro.
-* Adicionar na WishList: haverá a notificação que o livro foi adicionado na WishList.
+* * Adicionar na WishList: haverá a notificação que o livro foi adicionado na WishList.
 * Visualizar Livro: abre tela que contém as descrições básicas do livro, localização e informações a cerca do usuário proprietário. Existe também a opção de compartilhar o anúncio do livro no facebook e entrar em bate-papo com o proprietário.
 4. Wishlist(Lista de Desejos): Contém todos os livos desejados que foram adicionados em Anúncios[3]. Ao clicar em um item da lista aparecerá as opções Remover da Wishlist e Visualizar Localização.
 * Remover da Wishlist: remove o item da lista.
