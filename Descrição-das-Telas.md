@@ -84,7 +84,7 @@ que direcionam para novas telas.</P>
 	</OL>
 	<LI><P STYLE="margin-bottom: 0in">Conversas: Contém a lista de
 	conversas efetuadas ao se demonstrar interesse por algum livro em
-	Anúncios[3] na opção Visualizar Livro[3-b]. Ao clicar sobre um
+	Anúncios[3] na opção Visualizar Livro[3-ii]. Ao clicar sobre um
 	dos itens da lista será direcionado a uma sala de  bate-papo.</P>
 </OL>
 </BODY>
