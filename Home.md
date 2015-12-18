@@ -1,5 +1,3 @@
-### **Kisan**
-
 **Aplicação:** Compartilhamento de Livros.
 
 **Nome Fantasia:** Knowledge Sharing - Kisan
