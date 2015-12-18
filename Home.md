@@ -4,7 +4,7 @@
 
 **Nome Fantasia:** Knowledge Sharing - Kisan
 
-# **Descrição:**
+**Descrição:**
 
 A ideia inicial é desenvolver uma aplicação, para fomentar o compartilhamento de livros. Usuários do sistema podem realizar o login no aplicativo através da rede social Facebook, tais usuários podem anunciar livros para compartilhar, assim como solicitar o empréstimo dos mesmos. Usuários podem compartilhar seus livros disponíveis através da criação de anúncios. Cada livro anunciado contém uma imagem da capa, título, autor e tempo máximo de empréstimo. A localização do livro é feita de acordo com os dados fornecidos no perfil do usuário. Ao anunciar um livro é possível visualizar a lista de anúncios, e filtrá-los de acordo com o status de cada anúncio, ou seja, disponível ou em compartilhamento. 
 
