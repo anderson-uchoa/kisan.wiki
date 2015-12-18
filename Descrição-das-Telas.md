@@ -1,10 +1,28 @@
-1. Login: O usuário iria se conectar ao aplicativo através da conta do Facebook.
-2. Livros anunciados: São apresentados todos os livros disponíveis para serem emprestados ou que estão próximos de estarem disponíveis (escolha através de filtro). A lista de livros conterá apenas a imagem e o nome do livro. Há um componente que irá guiar ao menu de opções de perfil, anúncio e logout.
-3. Perfil: Contém foto, nome, cidade e descrição do usuário.
-Anúncios: Todos os anúncios dos livros feitos pelo usuário, informando o status do livro (emprestado ou não).
-Adicionar anúncio: Um ícone na tela de anúncios redirecionará a uma tela que irá expor os dados a serem preenchidos para publicação de um anúncio. Os dados serão: foto, título, gênero e autor.
-Descrição do anúncio:  Tela que apresenta as descrições do  livro desejado pelo usuário, ao clicar no ícone de um livro na tela de Vis Anúncios,  será apresentado as informações do livro, tais como: título, autor(es) e gênero, também informará o proprietário do livro com algumas informações, por exemplo, nome e cidade. O usuário poderá contatar com o proprietário através do ícone de chat. 
-Chat: Nesta tela o usuário poderá solicitar  o empréstimo do livro, isso é através do chat, o usuário poderá  somente enviar e receber mensagens, ou seja, troca de informações entre solicitante e solicitado.
+**Entrada**
+Recursos para entrada e cadastro.
+
+1. **Sign in:** O usuário poderá logar usando a conta do facebook ou ao criar uma conta.
+2. **Sign up:** Nessa tela o usuário que não optou por fazer o login com a conta do facebook irá efetuar o cadsastro. Após cadastro abre-se a tela de “Anúncios”.
+
+**Telas Iniciais:**
+Contém as “tabs” Anúncios[3] e Wishlist[4].
+
+3. **Anúncios:** Aqui estarão todos os anúncios de livros que estão próximos.  Ao clicar em um anúncio aparecerá as opções de Adicionar na WishList e Visualizar Livro.
+* Adicionar na WishList: haverá a notificação que o livro foi adicionado na WishList.
+* Visualizar Livro: abre tela que contém as descrições básicas do livro, localização e informações a cerca do usuário proprietário. Existe também a opção de compartilhar o anúncio do livro no facebook e entrar em bate-papo com o proprietário.
+4. Wishlist(Lista de Desejos): Contém todos os livos desejados que foram adicionados em Anúncios[3]. Ao clicar em um item da lista aparecerá as opções Remover da Wishlist e Visualizar Localização.
+* Remover da Wishlist: remove o item da lista.
+* Visualizar localização: abre uma tela contendo um mapa no qual o livro poderá ser encontrado.
+
+**Menu Navigator**
+Contém uma lista de opções(botões) que direcionam para novas telas.
+
+5. **Meu Perfil:** Fornece a opção de configuração das informações contidas sobre o usuário.
+6. **Meus Anúncios:** Contém a lista de anúncios de livros que foram adicionados pelo usuário e fornece a opção para adicionar um novo anuncio no botão flutuante com símbolo “+”. Ao clicar sobre um dos itens da lista aparecerá as opções para Deletar Livro, Editar Livro e Visualizar Livro.
+* Deletar Livro: remove o item da lista.
+* Editar Livro: abre tela onde contém as informações básicas do livro para serem alteradas.
+* Visualizar Livro: abre tela que contém as descrições básicas do livro, localização e informações a cerca do usuário proprietário. Existe também a opção de compartilhar o anúncio do livro no facebook e entrar em bate-papo com o proprietário.
+7. **Conversas:** Contém a lista de conversas efetuadas ao se demonstrar interesse por algum livro em Anúncios[3] na opção Visualizar Livro[3-b]. Ao clicar sobre um dos itens da lista será direcionado a uma sala de  bate-papo.
 
 
 
