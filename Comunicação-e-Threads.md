@@ -9,6 +9,7 @@
 ## Threads
 
 * ### Definição: 
-
+o AsyncTask é uma Classe Abstrata utilizada para execução de métodos em uma thread background, deixando livre a Thread UI.
 
 * ### Na aplicação:
+É utilizado para adicionar livro em AddAnuncioActivity e verificar se usuário está cadastrado em PreProcessamentoActivity.
