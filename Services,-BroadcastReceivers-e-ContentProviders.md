@@ -2,16 +2,16 @@
 
 * ### Definição:
 
-* ### Na aplicação
+* ### Na aplicação:
 
 ## BroadcastReceivers
 
 * ### Definição:
 
-* ### Na aplicação
+* ### Na aplicação:
 
 ## ContentProviders
 
 * ### Definição:
 
-* ### Na aplicação
+* ### Na aplicação:
